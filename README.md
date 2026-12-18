@@ -25,7 +25,7 @@
 - 🎬 I also create **TikTok videos** and enjoy video editing.
 - 🌱 I am learning something new every week and building my own projects.
 - 🗣️ I speak **Amharic, English and Wolaytta**.
-- 🌐 My portfolio website: **[yabiillustration-svg.github.io/portfolio](https://yabiillustration-svg.github.io/portfolio/)**
+- 🌐 My portfolio website: **[yabiillustration-svg.github.io/portfolio](https://yabiillustration-svg.github.io/yabiillustration-svg/)**
 - 📫 Reach me at **yabiillustration@gmail.com** or **+251 982 028 700**.
 
 ---
